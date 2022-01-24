@@ -8,6 +8,7 @@ and then registering/unregistering commands in the manner that suits them best. 
 ## Overview
 ### Properties
 * [CMD_QUEST_FORM](#CMD_QUEST_FORM)
+* [AdvancedFeatures](#AdvancedFeatures)
 
 ### Functions
 * [RegisterCommand](#RegisterCommand)
@@ -19,7 +20,19 @@ and then registering/unregistering commands in the manner that suits them best. 
 
 ## Properties
 #### <a id="CMD_QUEST_FORM"></a> `int property CMD_QUEST_FORM = 0x00000D61 autoreadonly`
- The core nl_cmd quest script 
+ The core nl_cmd quest script form 
+***
+#### <a id="AdvancedFeatures"></a> `bool property AdvancedFeatures hidden`
+Toggles the advanced features flag on the script. If enabled, two commands will automatically be registered for use in-game: \
+RegisterCommandOn_thisscriptname(string,string,string,string) \
+UnregisterCommandFrom_thisscriptname(string)
+
+
+**Get:**
+If AdvancedFeatures is enabled or not. Default is False.
+
+**Set:**
+bool - Enable AdvancedFeatures
 ***
 
 ## Functions
@@ -42,7 +55,7 @@ Unregister an existing command from the nl_cmd framework.
 * cmd - The command string.
 
 **Return:**
-A bool indicating if the de-registration succeeded or not
+A bool indicating if the unregistration succeeded or not
 ***
 #### <a id="PrintConsole"></a> `function PrintConsole(string text)`
 Print some text to the console.
