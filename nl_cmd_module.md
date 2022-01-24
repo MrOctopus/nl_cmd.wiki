@@ -41,8 +41,8 @@ Register a new command to the nl_cmd framework.
 
 **Params:**
 * cmd - The command string. All characters are allowed except '(' and ')'
-* callback - The string name of the event callback function.
-* vars - A variable type definition represented as a string if the callback takes any arguments. Types are separated by , and no spaces, e.g. "string,string,int" or "bool"
+* callback - The string name of the event callback function
+* vars - A variable type definition represented as a string if the callback takes any arguments. Types are separated by , and no spaces, e.g. "string,string,int" or "bool". Valid types are bool, int, string, form, float
 * desc- A string description of the command that will be printed to the console if the player types "nl_cmd help commands"
 
 **Return:**
@@ -52,7 +52,7 @@ A bool indicating if the registration succeeded or not
 Unregister an existing command from the nl_cmd framework.
 
 **Params:**
-* cmd - The command string.
+* cmd - The command string
 
 **Return:**
 A bool indicating if the unregistration succeeded or not
