@@ -1,7 +1,7 @@
 # Documentation (nl_cmd_module)
 
 ### Author: NeverLost
-### Version: 1.0.0
+### Version: 1.0.1
 This script contains the official API functions of nl_cmd. To call them, the mod author simply needs to extend the base nl_cmd_module script, \
 and then registering/unregistering commands in the manner that suits them best. For example, in the OnInit() script event.
 
@@ -15,6 +15,7 @@ and then registering/unregistering commands in the manner that suits them best. 
 * [UnregisterCommand](#UnregisterCommand)
 * [PrintConsole](#PrintConsole)
 * [ClearConsole](#ClearConsole)
+* [ExecuteConsoleNative](#ExecuteConsoleNative)
 * [GetCurrentConsoleSelection](#GetCurrentConsoleSelection)
 * [GetLastConsoleCommand](#GetLastConsoleCommand)
 
@@ -66,7 +67,13 @@ Print some text to the console.
 #### <a id="ClearConsole"></a> `function ClearConsole()`
 Clear the console history.
 ***
-#### <a id="GetCurrentConsoleSelection"></a> `ObjectReference function GetCurrentConsoleSelection()`
+#### <a id="ExecuteConsoleNative"></a> `function ExecuteConsoleNative(string command)`
+Execute a native console command.
+
+**Params:**
+* command - The native string command to execute
+***
+#### <a id="GetCurrentConsoleSelection"></a> `objectreference function GetCurrentConsoleSelection()`
 Get the current user reference selection in the console menu.
 
 **Return:**
