@@ -74,7 +74,8 @@ Execute a native console command.
 * cmd - The native string command to execute
 ***
 #### <a id="GetCurrentConsoleSelection"></a> `objectreference function GetCurrentConsoleSelection()`
-Get the current user reference selection in the console menu.
+Get the current user reference selection in the console menu. \
+This is only a wrapper around the SKSE Game.GetcurrentConsoleRef().
 
 **Return:**
 The object reference of the currently selected object, or None if nothing is selected
