@@ -1,7 +1,7 @@
 # Documentation (nl_cmd_globalinfo)
 
 ### Author: NeverLost
-### Version: 1.0.1
+### Version: 1.0.2
 This script contains useful global functions to check the nl_cmd api version/state.
 
 ## Overview
