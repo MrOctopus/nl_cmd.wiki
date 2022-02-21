@@ -1,7 +1,7 @@
 # Documentation (nl_cmd_util)
 
 ### Author: NeverLost
-### Version: 1.0.2
+### Version: 1.0.3
 This script contains miscellaneous useful global functions.
 
 ## Overview
